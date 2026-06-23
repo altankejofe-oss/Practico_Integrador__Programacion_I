@@ -2,7 +2,7 @@ Gestión de Datos de Países en Python
 
 Descripción
 
-Este proyecto fue desarrollado para el Trabajo Práctico Integrador de Programación 1.
+Este proyecto fue desarrollado para el Trabajo Práctico Integrador de Programación.
 
 La aplicación permite gestionar información de distintos países mediante un menú en consola. Los datos son cargados desde un archivo CSV y pueden ser consultados, modificados y analizados mediante distintas opciones.
 
